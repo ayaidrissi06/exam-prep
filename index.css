@@ -1,0 +1,441 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:rgb(0, 0, 0);
+    color:white;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between; /* Pousse le logo à gauche et la nav à droite */
+    align-items: center;            /* Centre verticalement le logo et les liens */
+    padding: 20px 80px;             /* 20px en haut/bas, et 80px sur les côtés pour décoller des bords */
+    background-color: #111111;      /* Même fond sombre que le reste du site */
+    box-sizing: border-box;
+}
+
+/* Le logo */
+.header img {
+    height: 50px;                   /* Fixe une hauteur propre pour que le logo ne soit ni trop grand ni trop petit */
+    width: auto;                    /* Garde les proportions de ton image */
+   
+}
+
+/* Le conteneur des liens */
+.nav {
+    display: flex;
+    gap: 35px;                      /* Crée un espace régulier de 35px entre chaque lien */
+}
+
+/* Les liens de navigation */
+.nav a {
+    color: white;                   /* Liens en blanc */
+    text-decoration: none;          /* Supprime le soulignement des liens */
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;    /* Transition douce pour l'effet au survol */
+}
+
+/* Effet au survol des liens */
+.nav a:hover {
+    color: #3a86ff;                 /* Change de couleur (par exemple le bleu flashy) quand on passe la souris */
+}
+
+
+.avatar{
+    width: 140px;
+    height:140px;
+    border-radius:50%;
+   background: linear-gradient(to bottom, #ff007f, #7a00ff);
+    padding: 4px; /* Crée la bordure dégradée */
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(122, 0, 255, 0.3);
+}
+
+.avatar img{
+    width: 100%;
+    height:100%;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.contnent{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:20px;
+    max-width:500px;
+    margin:0 auto;
+}
+
+.text1.contnent{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+.text2.contnent{
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+.boutons{
+    display:flex;
+    gap:15px;
+    margin-top:20px;    
+}
+
+.boutons button{
+    padding: 10px;
+    
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.btn1{
+    background-color:white;
+    color:black;
+    border:none;
+}
+
+.btn2{
+    background-color:transparent;
+    color:white;
+    border:2px solid white;
+}
+
+.langages{
+    display:flex;
+    gap:10px;
+    margin-top:30px;
+    flex-direction:column;
+    align-items:center;
+}
+
+.logos{
+    display:flex;
+    gap:15px;
+}
+
+.logos img{
+    width:20px;
+    height:20px;
+}
+
+.langages p{
+    
+    align-items:center;
+    gap:10px;
+    font-size:12px;
+}
+
+/* --- SECTION PROJETS --- */
+.projects {
+    width: 100%;
+    max-width: 1000px; /* Aligne la largeur max avec le reste du site */
+    margin: 60px auto;  /* Espace au-dessus/en-dessous et centre le bloc */
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Le conteneur qui place les cartes côte à côte */
+.cards {
+    display: flex;
+    gap: 30px;            /* Crée l'espace de 30px entre les deux cartes */
+    justify-content: center;
+    width: 100%;
+}
+
+/* Style commun pour Card1 et Card2 (évite de répéter le code) */
+.card1, .card2 {
+    background-color: #1a1a1a; /* Fond gris très foncé pour la carte */
+    border: 1px solid #222222;  /* Fine bordure subtile */
+    border-radius: 16px;       /* Bords bien arrondis comme sur la maquette */
+    overflow: hidden;          /* Force l'image à respecter les arrondis de la carte */
+    width: 45%;                /* Partage équitable de l'espace */
+    cursor: pointer;
+}
+
+
+
+/* L'image à l'intérieur de la carte */
+.cards img {
+    width: 100%;
+    height: 200px;             /* Hauteur fixe pour les miniatures */
+    object-fit: cover;         /* Recadre proprement l'image sans la déformer */
+    display: block;
+}
+
+/* Zone de texte sous l'image */
+.card-text {
+    padding: 20px;
+    text-align: left;
+}
+
+/* Le petit texte gris */
+.card-tag {
+    color: #666666;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0 0 8px 0; /* Supprime les marges par défaut et ajoute 8px en bas */
+}
+
+
+.card-title {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0; /* Supprime les marges par défaut du paragraphe */
+}
+
+.projects .titel{
+    color:rgb(255, 60, 0);
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* --- SECTION EXPERIENCES --- */
+.experiences {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1000px;
+    margin: 80px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    gap: 20px; /* Espace entre les différentes expériences */
+}
+
+/* Le titre "EXPERIENCE" en bleu flashy */
+.experiences .titel p {
+    color: #3a86ff; /* Bleu de la maquette */
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Le grand encadré avec la fameuse bordure violette */
+.exp-container {
+    width: 100%;
+    max-width: 800px;         /* Ajuste la largeur pour que ce soit centré et élégant */
+    margin: 0 auto;
+    background-color: #141414; /* Fond légèrement plus clair que le noir du body */
+
+    border-radius: 12px;       /* Bords arrondis */
+    padding: 10px 30px;
+    box-sizing: border-box;
+}
+
+/* Style d'un bloc d'expérience (prêt pour en recevoir plusieurs) */
+.exp-item {
+    padding: 30px 0;
+    text-align: left;
+    border-bottom: 1px solid #222222; /* Ligne de séparation entre chaque job */
+}
+
+/* Retire la ligne de séparation pour la dernière expérience tout en bas */
+.exp-item:last-child {
+    border-bottom: none;
+}
+
+/* Aligne le groupe (Logo + Titre) à gauche et la Date à droite */
+.exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Aligne le logo et le texte du titre sur la même ligne */
+.exp-company {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espace entre le logo et le titre */
+}
+
+/* Le logo de l'entreprise */
+.exp-company img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* Le titre du poste */
+.exp-title {
+    color: white;
+    font-size: 18px;
+    margin: 0;
+    font-weight: bold;
+}
+
+/* La date à droite */
+.exp-date {
+    color: #666666; /* Gris foncé */
+    font-size: 14px;
+    margin: 0;
+}
+
+/* La description du poste */
+.exp-desc {
+    color: #888888; /* Gris clair texturé */
+    font-size: 14px;
+    line-height: 1.6; /* Donne de l'air aux lignes de texte */
+    margin: 0;
+    padding-left: 39px; /* Aligne le texte sous le titre en sautant le logo */
+}
+
+/* --- FOOTER --- */
+.footer {
+    width: 100%;
+    /* Aligné avec la largeur de la section expérience */
+    margin: 80px auto 40px auto;
+    padding: 40px 20px 0 20px;
+    border-top: 1px solid #222222; /* Ligne fine de séparation au-dessus */
+    text-align: left; /* Tout le texte aligné à gauche */
+    box-sizing: border-box;
+    background-color: #222222; /* Fond légèrement plus clair que le noir du body */
+}
+
+.footer h4 {
+    font-size: 22px;
+    color: white;
+    margin: 0 0 15px 0;
+}
+
+.footer-desc {
+    color: #666666; /* Gris foncé texturé comme la maquette */
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Alignement du logo email et de l'adresse sur la même ligne */
+.email {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.email img {
+    width: 18px;
+    height: 14px;
+   
+}
+
+.email p {
+    color: white;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Alignement des icônes de réseaux sociaux côte à côte */
+.icons {
+    display: flex;
+    gap: 20px; /* Espace de 20px entre chaque icône */
+}
+
+.icons img {
+    width: 20px;
+    height: 20px;
+   
+   
+   
+}
+
+/* Éclaircit l'icône quand on passe la souris dessus */
+
+/* ==========================================
+   VERSION MOBILE (Écrans de moins de 768px)
+   ========================================== */
+@media screen and (max-width: 768px) {
+    
+    /* --- HEADER --- */
+    .header {
+        flex-direction: column; /* Le logo passe au-dessus du menu */
+        gap: 15px;
+        padding: 20px;          /* On réduit les gros espaces sur les côtés */
+    }
+
+    .nav {
+        gap: 20px;              /* On rapproche un peu les liens */
+    }
+
+    .nav a {
+        font-size: 14px;        /* Liens légèrement plus petits */
+    }
+
+    /* --- HERO SECTION --- */
+    .contnent {
+        padding: 20px;
+        margin: 30px auto;
+    }
+
+    .text1 h1 {
+        font-size: 28px;        /* On réduit la taille du gros titre pour qu'il ne coupe pas */
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .boutons {
+        flex-direction: column; /* Les boutons s'empilent l'un sur l'autre */
+        width: 100%;
+        max-width: 300px;       /* Pour éviter qu'ils soient trop larges */
+    }
+
+    .boutons button {
+        width: 100%;            /* Prennent toute la largeur de leur conteneur */
+    }
+
+    /* --- SECTION SKILLS (LOGOS) --- */
+    .logos {
+        flex-wrap: wrap;        /* Si les logos n'ont pas de place, ils passent à la ligne */
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .logos img {
+        width: 40px;            /* On réduit un poil la taille des logos */
+    }
+
+    /* --- SECTION PROJETS (CARDS) --- */
+    .cards {
+        flex-direction: column; /* Les cartes se mettent l'une sous l'autre */
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card1, .card2 {
+        width: 100%;            /* Les cartes prennent toute la largeur disponible */
+        max-width: 400px;       /* On limite pour que ça reste joli sur un petit écran */
+    }
+
+    /* --- SECTION EXPERIENCE --- */
+    .exp-container {
+        padding: 10px 15px;     /* Moins de padding interne dans le bloc sombre */
+    }
+
+    .exp-header {
+        flex-direction: column; /* Le titre du job au-dessus, la date en dessous */
+        align-items: flex-start;/* Aligné à gauche */
+        gap: 5px;
+    }
+
+    .exp-desc {
+        padding-left: 0;        /* On enlève le décalage pour gagner de la place */
+        margin-top: 10px;
+    }
+
+    /* --- FOOTER --- */
+    .footer {
+        padding: 30px 20px;
+    }
+}
