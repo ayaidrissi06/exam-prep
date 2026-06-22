@@ -12,7 +12,7 @@ body{
     align-items: center;            /* Centre verticalement le logo et les liens */
     padding: 20px 80px;             /* 20px en haut/bas, et 80px sur les côtés pour décoller des bords */
     background-color: #111111;      /* Même fond sombre que le reste du site */
-    box-sizing: border-box;
+    box-sizing: border-box; /* Assure que le padding est inclus dans la largeur totale */
 }
 
 /* Le logo */
@@ -33,7 +33,7 @@ body{
     color: white;                   /* Liens en blanc */
     text-decoration: none;          /* Supprime le soulignement des liens */
     font-size: 16px;
-    font-weight: 500;
+    font-weight: 500; /* Un peu plus gras pour qu'ils ressortent */
     transition: color 0.3s ease;    /* Transition douce pour l'effet au survol */
 }
 
@@ -49,7 +49,7 @@ body{
     border-radius:50%;
    background: linear-gradient(to bottom, #ff007f, #7a00ff);
     padding: 4px; /* Crée la bordure dégradée */
-    margin-bottom: 30px;
+    margin-bottom: 30px;/* Espace entre l'avatar et le texte en dessous */
     box-shadow: 0 10px 30px rgba(122, 0, 255, 0.3);
 }
 
@@ -298,7 +298,7 @@ body{
     padding: 40px 20px 0 20px;
     border-top: 1px solid #222222; /* Ligne fine de séparation au-dessus */
     text-align: left; /* Tout le texte aligné à gauche */
-    box-sizing: border-box;
+    box-sizing: border-box; /*  Assure que le padding est inclus dans la largeur totale */
     background-color: #222222; /* Fond légèrement plus clair que le noir du body */
 }
 
@@ -438,4 +438,29 @@ body{
     .footer {
         padding: 30px 20px;
     }
+}
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .menu-toggle { display: block; }
+    
+    .nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 80px; /* Ajuste selon la hauteur de ton header */
+        left: 0;
+        width: 100%;
+        background-color: #111;
+        padding: 20px 0;
+    }
+
+    .nav.active { display: flex; }
 }
